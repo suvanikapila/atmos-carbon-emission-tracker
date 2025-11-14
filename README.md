@@ -9,7 +9,7 @@
 [![Node.js](https://img.shields.io/badge/Node.js-Express-green)](https://expressjs.com/)
 [![YOLOv8](https://img.shields.io/badge/AI-YOLOv8n-orange)](https://github.com/ultralytics/ultralytics)
 
-[Live Demo](https://anshuSharma111.github.io/Atmos/) • [Backend API](https://atmos-7hli.onrender.com) • [Documentation](#documentation)
+[Live Demo](https://anshuSharma111.github.io/Atmos/) • [Backend API](https://atmos-7hli.onrender.com)
 
 </div>
 
@@ -121,27 +121,6 @@ Features:                     Features:                   Features:
 
 ---
 
-## 🎓 Goals & Vision
-
-### Primary Goals
-1. **Prevent Industrial Accidents** - Early detection of fire and hazardous gas emissions
-2. **Real-Time Monitoring** - Instant alerts for safety personnel
-3. **Cost-Effective Solution** - Using existing mobile devices as sensors
-4. **Accessible Technology** - Web-based monitoring from anywhere
-5. **Incident Documentation** - Comprehensive reports for analysis
-
-### Future Enhancements
-- 🔮 Multi-camera view (monitor multiple locations simultaneously)
-- 🔮 Historical data analysis and trends
-- 🔮 Machine learning for predictive maintenance
-- 🔮 Integration with industrial IoT sensors
-- 🔮 SMS/Email alert notifications
-- 🔮 Advanced analytics dashboard
-- 🔮 Support for additional gas types (H₂S, NH₃, etc.)
-- 🔮 Thermal camera integration
-
----
-
 ## 🚀 Quick Start
 
 ### Prerequisites
@@ -229,12 +208,6 @@ cd android
 # APK location: android/app/build/outputs/apk/release/app-release.apk
 ```
 
-### Troubleshooting
-- **Metro bundler cache issues:** `npx react-native start --reset-cache`
-- **Android build errors:** `cd android && ./gradlew clean`
-- **Camera permissions:** Check Android Settings → Apps → Atmos → Permissions
-- **Connection errors:** Verify `app.config.js` has correct server URL
-
 ---
 
 ## 🌐 Web Viewer Setup
@@ -288,43 +261,6 @@ git push origin main
 
 ---
 
-## 📖 Documentation
-
-| Document | Description |
-|----------|-------------|
-| [PRODUCTION_READY.md](PRODUCTION_READY.md) | Production deployment summary |
-| [PRODUCTION_DEPLOY.md](PRODUCTION_DEPLOY.md) | Detailed deployment guide |
-| [SETUP.md](SETUP.md) | Original setup instructions |
-| [URLS.md](URLS.md) | Environment URLs reference |
-
----
-
-## 🧪 Testing
-
-### Production Readiness Check
-```bash
-npm run production-check
-```
-
-Validates:
-- Configuration files
-- Essential dependencies
-- Build setup
-- Deployment structure
-
-### Manual Testing Checklist
-- [ ] Mobile app connects to backend
-- [ ] Video streams to web viewer
-- [ ] Fire detection triggers alerts
-- [ ] Gas thresholds trigger alerts
-- [ ] Alert modal displays correctly
-- [ ] Reports download successfully
-- [ ] Graphs update in real-time
-- [ ] Disconnect/reconnect works
-- [ ] Multiple viewers can connect
-
----
-
 ## 🛠️ Technology Stack
 
 ### Mobile App
@@ -351,58 +287,8 @@ Validates:
 ### Infrastructure
 - **Render.com** - Backend hosting (Free tier)
 - **GitHub Pages** - Static site hosting
-- **GitHub Actions** - CI/CD (optional)
-
+- 
 ---
-
-## 📊 Performance
-
-### Video Streaming
-- **Resolution:** 640x480 (optimal for detection)
-- **Framerate:** 30 FPS (smooth playback)
-- **Latency:** <500ms (local), <2s (cloud)
-- **Bandwidth:** ~500 Kbps (adaptive)
-
-### AI Detection
-- **Model:** YOLOv8n (2.5MB, 3.2M parameters)
-- **Inference:** 50-200ms per frame
-- **Accuracy:** ~85% for fire/smoke
-- **Device:** CPU inference (no GPU required)
-
-### Resource Usage
-- **Mobile:** ~15% CPU, ~100MB RAM
-- **Backend:** ~50MB RAM (idle), ~200MB (active)
-- **Browser:** ~100MB RAM per viewer
-
----
-
-## 🤝 Contributing
-
-We welcome contributions! Here's how you can help:
-
-1. **Report Bugs** - Open an issue with reproduction steps
-2. **Suggest Features** - Propose new functionality
-3. **Submit PRs** - Fix bugs or add features
-4. **Improve Docs** - Help others understand Atmos
-5. **Test** - Try on different devices and report results
-
-### Development Workflow
-```bash
-# 1. Fork and clone
-git clone https://github.com/YOUR_USERNAME/Atmos.git
-
-# 2. Create feature branch
-git checkout -b feature/amazing-feature
-
-# 3. Make changes and test
-npm run production-check
-
-# 4. Commit and push
-git commit -m "Add amazing feature"
-git push origin feature/amazing-feature
-
-# 5. Open Pull Request
-```
 
 ---
 
@@ -410,25 +296,6 @@ git push origin feature/amazing-feature
 
 This project is developed for HackChrono 2025. 
 All rights reserved.
-
----
-
-## 🙏 Acknowledgments
-
-- **YOLOv8** by Ultralytics for fire detection
-- **WebRTC** for real-time video streaming
-- **Open-Meteo** for environmental data API
-- **React Native** for mobile framework
-- **Render.com** for backend hosting
-- **GitHub Pages** for web hosting
-
----
-
-## 📞 Contact & Support
-
-- **Developer:** Anshu Sharma
-- **GitHub:** [@AnshuSharma111](https://github.com/AnshuSharma111)
-- **Repository:** [Atmos](https://github.com/AnshuSharma111/Atmos)
 
 ---
 
@@ -450,13 +317,3 @@ All rights reserved.
 - Laboratory monitoring
 - Testing facilities
 - R&D centers
-
----
-
-<div align="center">
-
-**Built with ❤️ for Industrial Safety**
-
-[⭐ Star us on GitHub](https://github.com/AnshuSharma111/Atmos) • [🐛 Report Bug](https://github.com/AnshuSharma111/Atmos/issues) • [✨ Request Feature](https://github.com/AnshuSharma111/Atmos/issues)
-
-</div>
